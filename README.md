@@ -16,7 +16,7 @@ TO DEACTIVATE VIRTUAL ENVIRONMENT WHEN DONE, RUN THIS COMMAND:
 1. deactivate
 
 DESCRIPTION:
-This is a pygame-ce demo for a roguelike game that has a procedural dungeon generator, A* pathfinding, FOV using a technique called shadowcasting (similar to raycasting, but optimized for top-down tile-based games), and has a custom renderer that can toggle between display graphics in top-down or isometric view.
+This is a pygame-ce demo for a roguelike game that has a procedural dungeon generator, A* pathfinding, FOV using a technique called shadowcasting (similar to raycasting, but optimized for top-down tile-based games), and has a custom renderer that can toggle between displaying graphics in top-down or isometric view.
 Dungeons consist of a large world of procedurally-generated rooms that are connected by corridors. Small rooms are randomly assigned interior templates and large rooms are subdivided to contain random wall patterns to be like ruins.
 
 CONTROLS:
